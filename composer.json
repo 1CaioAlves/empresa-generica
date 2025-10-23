@@ -1,0 +1,19 @@
+{
+    "name": "caioalves/empresa-generica",
+    "description": "Projeto da Aula de Programação para Internet do Curso de GTI da Fatec Jaú",
+    "type": "project",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "App\\": "app/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Caio Vinicius Alves",
+            "email": "caio.alves17@fatec.sp.gov.br"
+        }
+    ],
+    "minimum-stability": "stable",
+    "require": {}
+}
